@@ -1,0 +1,13 @@
+# Fundibot
+
+> Free, no-login course and institution finder for South African matric students, covering universities, universities of technology and TVET colleges.
+
+## Pages
+- [Home](https://fundibot.qwabi.co.za/)
+- [Course finder](https://fundibot.qwabi.co.za/tools/course-finder): search courses by name and province
+- [Institutions](https://fundibot.qwabi.co.za/tools/institutions)
+- [Career recommender](https://fundibot.qwabi.co.za/tools/career-recommender)
+- [Subject advisor](https://fundibot.qwabi.co.za/tools/subject-advisor)
+- [Bursary finder](https://fundibot.qwabi.co.za/tools/bursary-finder)
+- [About](https://fundibot.qwabi.co.za/about)
+- [Stats](https://fundibot.qwabi.co.za/stats)
